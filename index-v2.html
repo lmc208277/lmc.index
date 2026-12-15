@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智慧語言教學備課系統入口</title>
+  <style>
+    :root {
+      --bg-color: #f4f7f9;
+      --card-bg: #ffffff;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --badge-html: #e0f2fe;
+      --badge-html-text: #0369a1;
+      --badge-py: #fce7f3;
+      --badge-py-text: #be185d;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 2rem;
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      margin: 2rem 0 1rem;
+      padding-left: 0.75rem;
+      border-left: 4px solid var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 1.5rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.75rem;
+      gap: 0.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: var(--text-main);
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge.html {
+      background-color: var(--badge-html);
+      color: var(--badge-html-text);
+    }
+
+    .badge.streamlit {
+      background-color: var(--badge-py);
+      color: var(--badge-py-text);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+      background-color: var(--primary-hover);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>智慧語言教學備課系統</h1>
+      <p>整合生成式 AI 提示詞工程、語料等級檢索與課堂互動教材之數位備課工作台</p>
+    </header>
+
+    <!-- 區塊一：基礎必備 5 項工具 -->
+    <h2 class="section-title">基礎必備工具（課堂核心教學）</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <div class="card-header">
+            <h3>1. 生詞簡報製作提示詞生成器</h3>
+            <span class="badge html">HTML 工具</span>
+          </div>
+          <p>輸入目標生詞與學習者程度（如 CEFR / TBCL 等級），自動產出結構化簡報大綱、例句與板書設計提示詞。</p>
+        </div>
+        <a href="file:///C:/Users/user/Downloads/%E8%AE%80%E6%9B%B8%2011457207%20(1).pdf" target="_blank" rel="noopener noreferrer" class="btn">開啟應用程式 &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-header">
+            <h3>2. 語法點簡報製作提示詞生成器</h3>
+            <span class="badge html">HTML 工具</span>
+          </div>
+          <p>針對特定句型與語法功能，生成包含情境導入、結構拆解、偏誤對比與機械式練習的教學簡報指令。</p>
+        </div>
+        <a href="file:///C:/Users/user/Downloads/index%20(1).html" target="_blank" rel="noopener noreferrer" class="btn">開啟應用程式 &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-header">
+            <h3>3. 生詞示意表徵圖／影片生成器</h3>
+            <span class="badge html">HTML 工具</span>
+          </div>
+          <p>將抽象或具象詞彙轉化為具備視覺一致性、無文字干擾的 AI 繪圖與短影音分鏡提示詞。</p>
+        </div>
+        <a href="file:///C:/Users/user/Downloads/_ToneOZ%20%E6%BE%B3%E8%81%B2%E9%80%9A%20(1).pdf" target="_blank" rel="noopener noreferrer" class="btn">開啟應用程式 &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-header">
+            <h3>4. 教材比對資料庫／等級檢索</h3>
+            <span class="badge streamlit">Streamlit / 外部連結</span>
+          </div>
+          <p>串接臺灣華語文能力基準（TBCL）或自建詞表資料庫，快速檢核課文超綱詞彙與語法難度分級。</p>
+        </div>
+        <a href="https://coct.naer.edu.tw/" target="_blank" rel="noopener noreferrer" class="btn">開啟資料庫 &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-header">
+            <h3>5. Information Gap 資訊差工作單生成器</h3>
+            <span class="badge streamlit">Streamlit 應用</span>
+          </div>
+          <p>自動將完整文本或表格拆分為 Student A 與 Student B 雙版本學習單，促進課堂真實溝通互動。</p>
+        </div>
+        <a href="file:///C:/Users/user/Downloads/%E5%9E%83%E5%9C%BE%E8%BB%8A%E4%BE%86%E4%BA%86_%E8%B3%87%E8%A8%8A%E8%90%BD%E5%B7%AE%E5%AD%B8%E7%BF%92%E5%96%AE.html" target="_blank" rel="noopener noreferrer" class="btn">開啟應用程式 &rarr;</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>智慧語言教學備課系統入口 &copy; 2026 | Deployed on GitHub Pages</p>
+    </footer>
+  </div>
+
+</body>
+</html>
